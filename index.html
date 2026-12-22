@@ -1,0 +1,27 @@
+<!doctype html>
+
+<title>Timer</title>
+<meta name=author content="H. Paone">
+<meta name=application-name content=timer>
+<meta name=description content="Timer for the web"
+<link rel=stylesheet href=stylesheet.css>
+
+<h1>⏲︎ Timer</h1>
+<div id=timer>
+<input id=hours value=00
+       onkeydown=inputOnKeyDown(event)
+       onclick=inputOnClick(event)>
+<span>:</span>
+<input id=minutes value=00
+       onkeydown=inputOnKeyDown(event)
+       onclick=inputOnClick(event)>
+<span>:</span>
+<input id=seconds value=00
+       onkeydown=inputOnKeyDown(event)
+       onclick=inputOnClick(event) >
+</div>
+
+<p>
+<button onclick=startTimer(event)>Start!</button>
+
+<script src=timer.js></script>

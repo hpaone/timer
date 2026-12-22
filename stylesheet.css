@@ -1,0 +1,48 @@
+
+:root {
+    font-family: Helvetica;
+}
+
+body {
+    /* Positioning */
+    display: flex;
+    flex-direction: column;
+    margin: 25vh 25vw;
+    text-align: center;
+
+    /* Colors */
+    color: white;
+    border: solid 1px white;
+    padding: 2em;
+    background-color: #1c1c1c;
+}
+
+
+#timer {
+    display: flex;
+    margin: 2em 22%;
+
+    span {
+	font-size: 5vw;
+	width: 1ch;
+	font-family: monospace;
+
+    }
+
+    input {
+	font-size: 5vw;
+	width: 2ch;
+	font-family: monospace;
+
+	background-color: #1c1c1c;
+	color: white;
+	caret-color: transparent;
+	border: solid 1px white;
+    }
+}
+
+button {
+    font-size: 3vw;
+    padding: .1em .5em;
+    margin: auto 39%;
+}
